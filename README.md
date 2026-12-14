@@ -194,6 +194,4 @@ GitHub: [@AyoubRamchani1](https://github.com/AyoubRamchani1)
 
 Project Repository: [CloudSentinel](https://github.com/AyoubRamchani1/CloudSentinel)
 
-## License
 
-This project is intended to be released under the MIT License.
